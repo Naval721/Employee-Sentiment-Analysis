@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+vaderSentiment
+scikit-learn
+jupyter
+nbformat
+python-docx

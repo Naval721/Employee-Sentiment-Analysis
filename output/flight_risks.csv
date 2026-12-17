@@ -1,0 +1,11 @@
+employee,total_negatives,flight_risk,first_flag_date,negatives_in_window
+bobette.riner@ipgdirect.com,23,True,2011-03-05,4
+don.baughman@enron.com,13,False,,0
+eric.bass@enron.com,15,True,2011-04-22,4
+john.arnold@enron.com,12,True,2010-05-25,4
+johnny.palmer@enron.com,21,True,2010-02-09,4
+kayne.coulter@enron.com,18,True,2010-04-06,4
+lydia.delgado@enron.com,16,False,,0
+patti.thompson@enron.com,20,True,2011-07-02,4
+rhonda.denton@enron.com,10,False,,0
+sally.beck@enron.com,25,True,2011-08-06,5
